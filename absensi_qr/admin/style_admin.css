@@ -1,0 +1,239 @@
+body{
+    margin:0;
+    background:#f1f5f9;
+    font-family:'Segoe UI',sans-serif;
+    overflow-x:hidden;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:#0f172a;
+    position:fixed;
+    top:0;
+    left:0;
+    padding:25px 20px;
+    overflow-y:auto;
+    z-index:999;
+    transition:0.3s;
+}
+
+.sidebar-title{
+    color:rgb(255, 255, 255);
+    font-size:30px;
+    font-weight:bold;
+    margin-bottom:35px;
+}
+
+.sidebar a{
+    display:block;
+    text-decoration:none;
+    color:#cbd5e1;
+    padding:14px 18px;
+    border-radius:16px;
+    margin-bottom:12px;
+    transition:0.3s;
+    font-size:17px;
+}
+
+.sidebar a:hover{
+    background:#1e293b;
+    color:white;
+}
+
+.sidebar a.active{
+    background:#2563eb;
+    color:white;
+    font-weight:bold;
+}
+
+/* ================= MAIN ================= */
+
+.main{
+    margin-left:250px;
+    padding:25px;
+    transition:0.3s;
+}
+
+/* ================= MOBILE BUTTON ================= */
+
+.menu-btn{
+    display:none;
+    position:fixed;
+    top:15px;
+    left:15px;
+    z-index:1001;
+
+    background:#2563eb;
+    color:white;
+    border:none;
+
+    width:45px;
+    height:45px;
+
+    border-radius:12px;
+    font-size:22px;
+}
+
+/* ================= TOPBAR ================= */
+
+.topbar{
+    background:rgb(255, 255, 255);
+    border-radius:22px;
+    padding:18px 22px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+
+    margin-bottom:30px;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-area img{
+    width:50px;
+}
+
+.logo-area h5{
+    margin:0;
+    font-weight:bold;
+}
+
+.admin-email{
+    color:#666;
+    font-weight:500;
+}
+
+/* ================= TITLE ================= */
+
+.page-title{
+    font-size:45px;
+    font-weight:bold;
+}
+
+.page-subtitle{
+    color:#666;
+    margin-bottom:30px;
+}
+
+/* ================= CARD ================= */
+
+.card-stat{
+    display:block;
+    border-radius:25px;
+    padding:30px;
+    color:white;
+    text-decoration:none;
+    height:100%;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card-stat h5{
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+.card-stat h1{
+    font-size:50px;
+    font-weight:bold;
+}
+
+.bg-blue{
+    background:#2563eb;
+}
+
+.bg-green{
+    background:#16a34a;
+}
+
+.bg-yellow{
+    background:#facc15;
+    color:#222;
+}
+
+/* ================= TABLE ================= */
+
+.table-box{
+    background:white;
+    border-radius:25px;
+    padding:25px;
+    overflow-x:auto;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* ================= GURU ================= */
+
+.guru-card{
+    background:white;
+    border-radius:22px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    height:100%;
+}
+
+.guru-img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.badge-unit{
+    background:#22d3ee;
+    color:white;
+    padding:8px 18px;
+    border-radius:30px;
+    display:inline-block;
+    font-weight:bold;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+    .sidebar{
+        left:-260px;
+    }
+
+    .sidebar.show{
+        left:0;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .main{
+        margin-left:0;
+        padding:70px 15px 15px;
+    }
+
+    .topbar{
+        flex-direction:column;
+        text-align:center;
+        gap:15px;
+    }
+
+    .logo-area{
+        flex-direction:column;
+    }
+
+    .page-title{
+        font-size:32px;
+    }
+
+    .card-stat h1{
+        font-size:40px;
+    }
+
+}

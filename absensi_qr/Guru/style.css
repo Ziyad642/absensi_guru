@@ -1,0 +1,159 @@
+body{
+    margin:0;
+    background:#4f67ff;
+    font-family:'Segoe UI',sans-serif;
+    padding-bottom:90px;
+}
+
+/* HEADER */
+
+.top-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 20px;
+}
+
+.yayasan-text{
+    color:white;
+    font-size:13px;
+    font-weight:600;
+}
+
+.header-profile{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* CONTENT */
+
+.container-content{
+    padding:20px;
+}
+
+/* SAPAAN */
+
+.greeting{
+    color:white;
+    font-size:34px;
+    font-weight:300;
+}
+
+.guru-name{
+    color:white;
+    font-size:38px;
+    font-weight:bold;
+    margin-bottom:35px;
+}
+
+/* SECTION */
+
+.section-title{
+    color:white;
+    font-size:42px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+/* PENGUMUMAN */
+
+.announcement-box{
+    background:#148a2a;
+    border-radius:22px;
+
+    padding:22px;
+    color:white;
+
+    margin-bottom:35px;
+}
+
+.announcement-title{
+    font-size:15px;
+    color:yellow;
+    margin-bottom:12px;
+}
+
+.announcement-text{
+    font-size:20px;
+    line-height:1.6;
+}
+
+/* MENU */
+
+.menu-box{
+    background:#f1f5f9;
+    border-radius:30px;
+
+    padding:30px;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.menu-item{
+    text-decoration:none;
+    color:black;
+    text-align:center;
+}
+
+.menu-icon{
+    background:#e5e7eb;
+
+    width:110px;
+    height:110px;
+
+    margin:auto;
+
+    border-radius:20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:45px;
+
+    margin-bottom:10px;
+}
+
+.menu-text{
+    font-size:20px;
+    font-weight:500;
+}
+
+/* BOTTOM NAVBAR */
+
+.bottom-navbar{
+    position:fixed;
+    bottom:0;
+    left:0;
+
+    width:100%;
+
+    background:white;
+
+    display:flex;
+    justify-content:space-around;
+
+    padding:12px 0;
+
+    border-radius:25px 25px 0 0;
+
+    box-shadow:0 -5px 15px rgba(0,0,0,0.1);
+}
+
+.nav-item{
+    text-decoration:none;
+    color:black;
+    text-align:center;
+}
+
+.nav-active{
+    color:#4f67ff;
+    font-weight:bold;
+}
